@@ -7,4 +7,3 @@
 * Interfaces are used as communication between layers. i.e. layer 6/7 interface works between layer 6 and 7
 * Horizontal Communications are crucial so that each layer can pass information and then decode using the same layer
 >* Protocols are the rules that control horizontal communications. Generally, they are referred to as protocol data units or PDU's. N-1 is in charge of passing its service data unit or SDU into layer Ns PDU format
-* **Layer 1**: The lowest layer is the physical layer.
