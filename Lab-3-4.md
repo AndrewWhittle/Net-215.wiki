@@ -1,7 +1,7 @@
 ## Step 3: Answer Questions - 1 Point
-* PC0 MAC Address:
-* There is/is not an IP address.
-* There are/are not IP addresses assigned on the switch.
+* PC0 MAC Address: 0001:C704:E9B2
+* There is not an IP address.
+* There are no IP addresses assigned on the switch.
 
 ## Step 11: Describe ARP Communication Process - 2 Points List the steps of the ARP communication process from when PC0 issues the ping until PC3 gets the ping response 
 
