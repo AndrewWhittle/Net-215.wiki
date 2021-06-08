@@ -20,5 +20,6 @@
 
 ## Step 15: Mac Address Table - 2 Points
 | MAC Address | Port |
+
 | 0001.4337.470d | Fa0/12 |
 | 0001.974e.dbc2 | Fa0/11 |
