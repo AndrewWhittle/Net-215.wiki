@@ -13,10 +13,12 @@
 * See canvas submission
 
 ## Step 13: Target Address Question  - 1 Point
-* The target address was 0000.0000.0000 because
+* The target address was 0000.0000.0000 because the address is not known yet and needs to be found through an ARP request.
 
 ## Step 13: Ethernet Destination Question - 1 Point
-* The destination address is FFFF.FFFF.FFFF because
+* The destination address is FFFF.FFFF.FFFF because the address is also not known and needs and ARP request
 
 ## Step 15: Mac Address Table - 2 Points
 | MAC Address | Port |
+| 0001.4337.470d | Fa0/12 |
+| 0001.974e.dbc2 | Fa0/11 |
