@@ -15,18 +15,18 @@
 >* What is that decimal value multiplied by 4?  It should equal the number of bytes in the header:  20 bytes
 
 ## Question 3- Protocol Field (1 Point)
-* What is the protocol field value of the IP packet header in hexadecimal?
-* What protocol does that stand for?
+* What is the protocol field value of the IP packet header in hexadecimal?: 06
+* What protocol does that stand for?: TCP
 
 ## Question 4 - Time to Live (TTL) Field (1 Point)
-* What is the Time-to-Live (TTL) value of the packet in hexadecimal?
-* What is the Time-to-Live (TTL) value of the packet in decimal?
+* What is the Time-to-Live (TTL) value of the packet in hexadecimal?: 3b
+* What is the Time-to-Live (TTL) value of the packet in decimal?: 59
 
 ## Question 5 - TTL Field Research (3 Points)
-* What is the primary purpose of the TTL field? In other words, what is it intended to prevent? (a sentence or two)
-* How does the TTL value achieve this purpose? (a few sentences)
+* What is the primary purpose of the TTL field? In other words, what is it intended to prevent? (a sentence or two): The TTL field prevents a packet from looping infinitely.
+* How does the TTL value achieve this purpose? (a few sentences): TTL achieves this by setting a value that counts down between hops and causes the packet to expire at 0.
 
 ## Question 6 - TTL Field and Source (1 Point)
-* An IP packet with your computer IP as Source: What is the TTL Value?
-* An IP packet with your computer as Destination: What is the TTL Value?
-* Are they different? If so, why?
+* An IP packet with your computer IP as Source: What is the TTL Value?: 128
+* An IP packet with your computer as Destination: What is the TTL Value?: 59
+* Are they different? If so, why?: They are different because the distance is know so the TTl can be reduced
