@@ -1,18 +1,18 @@
 ![](https://nmap.org/book/images/hdr/MJB-IP-Header-800x576.png)
 ## Question 1 on Source and Destination(2 points)
-* Source Address Dotted Decimal (e.g. 129.170.18.3):
-* Source Address Hexadecimal (In middle pane of Wireshark-highlight "Source" and the hex will be highlighted in the lower pane):
-* Destination Address Dotted Decimal
-* Destination Address Hexadecimal
+* Source Address Dotted Decimal (e.g. 129.170.18.3): 151.101.118.248
+* Source Address Hexadecimal (In the middle pane of Wireshark-highlight "Source" and the hex will be highlighted in the lower pane): 97 65 76 f8
+* Destination Address Dotted Decimal: 192.168.0.131
+* Destination Address Hexadecimal: c0 a8 00 83
 
 ## Question 2 - IP Version and Header Length Fields (2 Points)
 * The Version Field is the first 4 bits of the IP header
-* What is the IP Version of your packet in decimal?
-* What is the version in binary (4 bits)?
+>* What is the IP Version of your packet in decimal?: 4
+>* What is the version in binary (4 bits)?: 0100
 * The Header Length Field is the next 4 bits and indicates the number of
-* What is the Header Length in binary (4 bits)?
-* What is that binary value converted to decimal?
-* What is that decimal value multiplied by 4?  It should equal the number of bytes in the header
+>* What is the Header Length in binary (4 bits)?: 0101
+>* What is that binary value converted to decimal?: 5
+>* What is that decimal value multiplied by 4?  It should equal the number of bytes in the header:  20 bytes
 
 ## Question 3- Protocol Field (1 Point)
 * What is the protocol field value of the IP packet header in hexadecimal?
