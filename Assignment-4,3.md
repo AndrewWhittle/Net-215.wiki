@@ -9,6 +9,6 @@ OSPF is a very popular interior routing protocol and is widely used in larger en
 
 The next questions are based on the following router network.  Each interface includes a network address and cost
 
-1. RIP is a vector distance router protocol.  It considers the number of hops to reach a destination and picks the shortest one.   Based on hop count. what is the shortest path between the client computer in the lower left and the server in Burlington, Vt and the number of hops. (1 Point)
+1. RIP is a vector distance router protocol.  It considers the number of hops to reach a destination and picks the shortest one. Based on hop count. What is the shortest path between the client computer in the lower left and the server in Burlington, Vt and the number of hops. (1 Point): The shortest path is San Francisco to Seattle to Chicago to Boston to Burlington for a total of 5 hops.
 
-2. OSPF is a cost-based protocol and determines the path with the least cost.  Based on cost, find the  lowest cost path between the client computer in the lower left and the server in Burlington, Vt. and  what is the total cost of the route? (1 Point)
+2. OSPF is a cost-based protocol and determines the path with the least cost.  Based on cost, find the  lowest cost path between the client computer in the lower left and the server in Burlington, Vt. and  what is the total cost of the route? (1 Point): The lowest cost route is San Francisco to Denver(25) to Kansas City(10) to New York(10) to Boston(10) to Burlington(50). In total the cost would be 105.
